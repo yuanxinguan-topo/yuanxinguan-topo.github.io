@@ -10,29 +10,29 @@
   },
   "work": [
     {
-      "name": "Ajou University",
+      "name": "Department of Mathematics, Ajou University",
       "position": "Postdoctoral Researcher",
       "url": "https://www.ajou.ac.kr/en/",
       "location": "Suwon, Korea",
       "startDate": "2026-12-01",
       "endDate": "",
-      "summary": "Department of Mathematics"
+      "summary": "Mentor: Professor Suyoung Choi"
     },
     {
-      "name": "Fudan University",
+      "name": "School of Mathematical Sciences, Fudan University",
       "position": "Visiting Scholar",
       "url": "https://math.fudan.edu.cn",
       "location": "Shanghai, China",
       "startDate": "2026-10-01",
       "endDate": "2026-11-24",
-      "summary": "School of Mathematical Sciences"
+      "summary": "Host: Professor Zhi Lü"
     }
   ],
   "education": [
     {
       "institution": "School of Mathematical Sciences, Fudan University",
       "url": "https://math.fudan.edu.cn",
-      "area": "Advisor: Zhi Lü",
+      "area": "Advisor: Professor Zhi Lü",
       "studyType": "Ph.D.",
       "location": "Shanghai, China",
       "startDate": "2021-09-01",
