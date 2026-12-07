@@ -8,7 +8,7 @@
     "url": "https://yuanxinguan-topo.github.io",
     "summary": ""
   },
-  "Work": [
+  "work": [
     {
       "name": "Ajou University",
       "position": "Postdoctoral Researcher",
@@ -30,7 +30,7 @@
   ],
   "education": [
     {
-      "institution": "School of Mathematical Sciences, Fudan University, Shanghai, China",
+      "institution": "School of Mathematical Sciences, Fudan University",
       "url": "https://math.fudan.edu.cn",
       "area": "Advisor: Zhi Lü",
       "studyType": "Ph.D.",
@@ -40,10 +40,11 @@
       "score": ""
     },
     {
-      "institution": "School of Mathematics, Sun Yat-Sen University, Guangdong, China",
+      "institution": "School of Mathematics, Sun Yat-Sen University",
       "url": "https://math.sysu.edu.cn",
       "area": "",
       "studyType": "B.S.",
+      "location": "Guangdong, China",
       "startDate": "2017-09-01",
       "endDate": "2021-07-01",
       "score": ""
