@@ -29,4 +29,5 @@ latest_posts:
 
 Hi! I am a postdoctoral researcher in the Department of Mathematics at Ajou University. 
 I received my Ph.D. from the School of Mathematical Sciences, Fudan University, under the supervision of Professor Zhi Lü.
+
 My research interests lie in algebraic topology and related fields, with a main focus on equivariant geometric bordism.
