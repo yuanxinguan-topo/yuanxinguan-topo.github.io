@@ -17,7 +17,16 @@
       "startDate": "2026-12-01",
       "endDate": "",
       "summary": "Department of Mathematics",
-    }
+    },
+    {
+      "name": "Fudan University",
+      "position": "Visiting Scholar",
+      "url": "https://math.fudan.edu.cn",
+      "location": "Suwon, Korea",
+      "startDate": "2026-10-01",
+      "endDate": "2026-11-24",
+      "summary": "School of Mathematical Sciences",
+    },
   ],
   "education": [
     {
