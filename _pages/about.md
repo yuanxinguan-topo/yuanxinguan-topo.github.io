@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I am a postdoctoral researcher in the Department of Mathematics at Ajou University. 
-I received my Ph.D. from the School of Mathematical Sciences, Fudan University, under the supervision of Professor Zhi Lü.
+Hi! I am a postdoctoral researcher in the Department of Mathematics at [Ajou University], working with [Professor Suyoung Choi](https://schoimath.github.io). 
+I received my Ph.D. from the School of Mathematical Sciences, Fudan University, under the supervision of [Professor Zhi Lü].
 
 My research interests lie in algebraic topology and related fields, with a main focus on equivariant geometric bordism.
